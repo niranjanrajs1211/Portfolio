@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#0B1220"/>
+  <path d="M0 0h1200v675H0z" fill="url(#dots)"/>
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#8FA1BA" fill-opacity=".08"/>
+    </pattern>
+  </defs>
+  <rect x="44" y="38" width="1112" height="599" rx="20" fill="#101A2B" stroke="#1E2A40"/>
+  <rect x="44" y="38" width="1112" height="62" rx="20" fill="#121C2E"/>
+  <path d="M44 80v20h1112V80" fill="#121C2E"/>
+  <circle cx="76" cy="69" r="7" fill="#2DD4BF"/>
+  <text x="96" y="75" fill="#E6EDF7" font-family="Arial,sans-serif" font-size="18" font-weight="700">CampusDesk</text>
+  <text x="1045" y="74" fill="#8FA1BA" font-family="Arial,sans-serif" font-size="13">ADMIN PANEL</text>
+  <rect x="44" y="100" width="190" height="537" fill="#0E1727"/>
+  <text x="72" y="145" fill="#8FA1BA" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">MENU</text>
+  <rect x="61" y="164" width="157" height="42" rx="9" fill="#003731"/>
+  <circle cx="83" cy="185" r="6" fill="#2DD4BF"/>
+  <text x="101" y="190" fill="#2DD4BF" font-family="Arial,sans-serif" font-size="14" font-weight="700">Students</text>
+  <text x="101" y="245" fill="#8FA1BA" font-family="Arial,sans-serif" font-size="14">Courses</text>
+  <text x="101" y="292" fill="#8FA1BA" font-family="Arial,sans-serif" font-size="14">Attendance</text>
+  <text x="101" y="339" fill="#8FA1BA" font-family="Arial,sans-serif" font-size="14">Reports</text>
+  <text x="274" y="151" fill="#E6EDF7" font-family="Arial,sans-serif" font-size="26" font-weight="700">Student records</text>
+  <text x="274" y="178" fill="#8FA1BA" font-family="Arial,sans-serif" font-size="14">Manage student information and academic records</text>
+  <rect x="973" y="128" width="145" height="42" rx="8" fill="#2DD4BF"/>
+  <text x="1001" y="154" fill="#00201C" font-family="Arial,sans-serif" font-size="14" font-weight="700">+ Add student</text>
+  <rect x="274" y="210" width="257" height="91" rx="12" fill="#121C2E" stroke="#1E2A40"/>
+  <text x="295" y="242" fill="#8FA1BA" font-family="Arial,sans-serif" font-size="13">TOTAL STUDENTS</text>
+  <text x="295" y="278" fill="#E6EDF7" font-family="Arial,sans-serif" font-size="29" font-weight="700">248</text>
+  <rect x="548" y="210" width="257" height="91" rx="12" fill="#121C2E" stroke="#1E2A40"/>
+  <text x="569" y="242" fill="#8FA1BA" font-family="Arial,sans-serif" font-size="13">ACTIVE COURSES</text>
+  <text x="569" y="278" fill="#E6EDF7" font-family="Arial,sans-serif" font-size="29" font-weight="700">12</text>
+  <rect x="822" y="210" width="296" height="91" rx="12" fill="#121C2E" stroke="#1E2A40"/>
+  <text x="843" y="242" fill="#8FA1BA" font-family="Arial,sans-serif" font-size="13">RECORD STATUS</text>
+  <text x="843" y="278" fill="#2DD4BF" font-family="Arial,sans-serif" font-size="21" font-weight="700">All systems ready</text>
+  <rect x="274" y="320" width="844" height="279" rx="12" fill="#121C2E" stroke="#1E2A40"/>
+  <text x="296" y="355" fill="#E6EDF7" font-family="Arial,sans-serif" font-size="16" font-weight="700">Recent students</text>
+  <text x="296" y="394" fill="#8FA1BA" font-family="Arial,sans-serif" font-size="12">STUDENT</text>
+  <text x="590" y="394" fill="#8FA1BA" font-family="Arial,sans-serif" font-size="12">PROGRAM</text>
+  <text x="850" y="394" fill="#8FA1BA" font-family="Arial,sans-serif" font-size="12">YEAR</text>
+  <text x="1000" y="394" fill="#8FA1BA" font-family="Arial,sans-serif" font-size="12">STATUS</text>
+  <path d="M295 409h802M295 469h802M295 529h802" stroke="#1E2A40"/>
+  <circle cx="313" cy="439" r="15" fill="#003731"/>
+  <text x="308" y="444" fill="#2DD4BF" font-family="Arial,sans-serif" font-size="12" font-weight="700">AR</text>
+  <text x="340" y="444" fill="#E6EDF7" font-family="Arial,sans-serif" font-size="14">Alex Rivera</text>
+  <text x="590" y="444" fill="#8FA1BA" font-family="Arial,sans-serif" font-size="14">Computer Science</text>
+  <text x="850" y="444" fill="#8FA1BA" font-family="Arial,sans-serif" font-size="14">Year 2</text>
+  <text x="1000" y="444" fill="#2DD4BF" font-family="Arial,sans-serif" font-size="13">Active</text>
+  <circle cx="313" cy="499" r="15" fill="#003731"/>
+  <text x="308" y="504" fill="#2DD4BF" font-family="Arial,sans-serif" font-size="12" font-weight="700">JM</text>
+  <text x="340" y="504" fill="#E6EDF7" font-family="Arial,sans-serif" font-size="14">Jordan Morgan</text>
+  <text x="590" y="504" fill="#8FA1BA" font-family="Arial,sans-serif" font-size="14">Information Systems</text>
+  <text x="850" y="504" fill="#8FA1BA" font-family="Arial,sans-serif" font-size="14">Year 3</text>
+  <text x="1000" y="504" fill="#2DD4BF" font-family="Arial,sans-serif" font-size="13">Active</text>
+  <circle cx="313" cy="559" r="15" fill="#003731"/>
+  <text x="308" y="564" fill="#2DD4BF" font-family="Arial,sans-serif" font-size="12" font-weight="700">SK</text>
+  <text x="340" y="564" fill="#E6EDF7" font-family="Arial,sans-serif" font-size="14">Sam Kim</text>
+  <text x="590" y="564" fill="#8FA1BA" font-family="Arial,sans-serif" font-size="14">Software Engineering</text>
+  <text x="850" y="564" fill="#8FA1BA" font-family="Arial,sans-serif" font-size="14">Year 1</text>
+  <text x="1000" y="564" fill="#2DD4BF" font-family="Arial,sans-serif" font-size="13">Active</text>
+</svg>

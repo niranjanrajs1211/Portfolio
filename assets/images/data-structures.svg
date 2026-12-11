@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#8FA1BA" fill-opacity=".08"/>
+    </pattern>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M0 0 8 4 0 8z" fill="#2DD4BF"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="675" fill="#0B1220"/>
+  <rect width="1200" height="675" fill="url(#dots)"/>
+  <rect x="54" y="38" width="1092" height="599" rx="20" fill="#101A2B" stroke="#1E2A40"/>
+  <text x="88" y="92" fill="#E6EDF7" font-family="Arial,sans-serif" font-size="25" font-weight="700">Data Structures Lab</text>
+  <text x="88" y="121" fill="#8FA1BA" font-family="Arial,sans-serif" font-size="14">Visualizing core structures and operations</text>
+  <rect x="88" y="151" width="670" height="435" rx="14" fill="#121C2E" stroke="#1E2A40"/>
+  <text x="119" y="190" fill="#8FA1BA" font-family="Arial,sans-serif" font-size="13" letter-spacing="1.5">SINGLY LINKED LIST</text>
+  <path d="M219 292h126M409 292h126M599 292h80" stroke="#2DD4BF" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="129" y="246" width="150" height="92" rx="12" fill="#0B1220" stroke="#2DD4BF" stroke-width="2"/>
+  <rect x="203" y="246" width="76" height="92" rx="0" fill="#003731" opacity=".8"/>
+  <text x="154" y="280" fill="#8FA1BA" font-family="Arial,sans-serif" font-size="12">HEAD</text>
+  <text x="154" y="314" fill="#E6EDF7" font-family="Arial,sans-serif" font-size="22" font-weight="700">12</text>
+  <rect x="319" y="246" width="150" height="92" rx="12" fill="#0B1220" stroke="#1E2A40" stroke-width="2"/>
+  <rect x="393" y="246" width="76" height="92" fill="#121C2E"/>
+  <text x="344" y="280" fill="#8FA1BA" font-family="Arial,sans-serif" font-size="12">NODE</text>
+  <text x="344" y="314" fill="#E6EDF7" font-family="Arial,sans-serif" font-size="22" font-weight="700">24</text>
+  <rect x="509" y="246" width="150" height="92" rx="12" fill="#0B1220" stroke="#1E2A40" stroke-width="2"/>
+  <rect x="583" y="246" width="76" height="92" fill="#121C2E"/>
+  <text x="534" y="280" fill="#8FA1BA" font-family="Arial,sans-serif" font-size="12">NODE</text>
+  <text x="534" y="314" fill="#E6EDF7" font-family="Arial,sans-serif" font-size="22" font-weight="700">36</text>
+  <text x="691" y="298" fill="#8FA1BA" font-family="Arial,sans-serif" font-size="15">null</text>
+  <path d="M163 430h530" stroke="#1E2A40"/>
+  <text x="119" y="469" fill="#8FA1BA" font-family="Arial,sans-serif" font-size="13" letter-spacing="1.5">TRAVERSAL OUTPUT</text>
+  <rect x="119" y="490" width="609" height="66" rx="9" fill="#0B1220"/>
+  <text x="143" y="530" fill="#2DD4BF" font-family="Consolas,monospace" font-size="18">12</text>
+  <text x="174" y="530" fill="#8FA1BA" font-family="Consolas,monospace" font-size="18"> → </text>
+  <text x="213" y="530" fill="#2DD4BF" font-family="Consolas,monospace" font-size="18">24</text>
+  <text x="244" y="530" fill="#8FA1BA" font-family="Consolas,monospace" font-size="18"> → </text>
+  <text x="283" y="530" fill="#2DD4BF" font-family="Consolas,monospace" font-size="18">36</text>
+  <text x="314" y="530" fill="#8FA1BA" font-family="Consolas,monospace" font-size="18"> → null</text>
+  <rect x="785" y="151" width="327" height="435" rx="14" fill="#0B1220" stroke="#1E2A40"/>
+  <text x="817" y="190" fill="#8FA1BA" font-family="Arial,sans-serif" font-size="13" letter-spacing="1.5">OPERATIONS</text>
+  <circle cx="823" cy="233" r="5" fill="#2DD4BF"/>
+  <text x="842" y="238" fill="#E6EDF7" font-family="Consolas,monospace" font-size="14">insert(node)</text>
+  <circle cx="823" cy="272" r="5" fill="#2DD4BF"/>
+  <text x="842" y="277" fill="#E6EDF7" font-family="Consolas,monospace" font-size="14">delete(value)</text>
+  <circle cx="823" cy="311" r="5" fill="#2DD4BF"/>
+  <text x="842" y="316" fill="#E6EDF7" font-family="Consolas,monospace" font-size="14">traverse(list)</text>
+  <path d="M817 348h263" stroke="#1E2A40"/>
+  <text x="817" y="386" fill="#8FA1BA" font-family="Arial,sans-serif" font-size="13">COMPLEXITY</text>
+  <text x="817" y="426" fill="#E6EDF7" font-family="Arial,sans-serif" font-size="14">Search</text>
+  <text x="1031" y="426" fill="#2DD4BF" font-family="Consolas,monospace" font-size="14">O(n)</text>
+  <text x="817" y="463" fill="#E6EDF7" font-family="Arial,sans-serif" font-size="14">Insert at head</text>
+  <text x="1031" y="463" fill="#2DD4BF" font-family="Consolas,monospace" font-size="14">O(1)</text>
+  <rect x="817" y="503" width="263" height="43" rx="8" fill="#003731"/>
+  <text x="842" y="530" fill="#2DD4BF" font-family="Arial,sans-serif" font-size="13" font-weight="700">Structure ready</text>
+</svg>

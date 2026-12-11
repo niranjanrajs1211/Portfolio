@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0B1220">
+  <title>Projects | Niranjanraj S</title>
+  <meta name="description" content="Explore software projects by Niranjanraj S, including a student management system, habit tracker, data structures, and operating systems work.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Projects | Niranjanraj S">
+  <meta property="og:description" content="Software projects built while learning Computer Science and practical development.">
+  <meta property="og:image" content="assets/og-image.svg">
+  <meta property="og:image:alt" content="Niranjanraj S — Computer Science student building practical software">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <script src="js/layout.js" defer></script>
+  <script src="js/cursor.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/effects.js" defer></script>
+</head>
+<body data-page="projects">
+  <div class="site-shell" id="top">
+    <div data-site-header></div>
+    <main id="main-content" class="page-main projects-main" tabindex="-1">
+      <section class="projects-section" aria-labelledby="projects-heading">
+        <div class="projects-intro">
+          <h1 id="projects-heading" class="page-heading">Projects</h1>
+          <p>Things I've built while learning</p>
+        </div>
+
+        <div class="projects-grid">
+          <div class="project-card-reveal scroll-reveal" data-scroll-reveal>
+            <article class="project-card" data-card-tilt data-cursor-hover data-cursor-label="View">
+              <div class="project-card-accent" aria-hidden="true"></div>
+              <span class="project-card-glare" aria-hidden="true"></span>
+              <div class="project-card-content">
+                <div class="project-card-details">
+                  <header>
+                    <h2>Student Management System</h2>
+                  </header>
+                  <p>Desktop application with a graphical interface to add and view student records, connected to a MySQL database using JDBC.</p>
+                  <div class="project-chips" aria-label="Technologies">
+                    <span class="project-chip">Java</span>
+                    <span class="project-chip">Swing</span>
+                    <span class="project-chip">JDBC</span>
+                    <span class="project-chip">MySQL</span>
+                  </div>
+                </div>
+                <footer class="project-card-footer">
+                  <a class="project-details-link" href="project-detail.html?id=student-management">
+                    <span>View Details</span>
+                    <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+                  </a>
+                  <!-- TODO: Replace with this project's repository URL. -->
+                  <a class="project-github-link" href="https://github.com/niranjanraj1211" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"></path>
+                    </svg>
+                    <span>GitHub</span>
+                  </a>
+                </footer>
+              </div>
+            </article>
+          </div>
+
+          <div class="project-card-reveal scroll-reveal" data-scroll-reveal>
+            <article class="project-card" data-card-tilt data-cursor-hover data-cursor-label="View">
+              <div class="project-card-accent" aria-hidden="true"></div>
+              <span class="project-card-glare" aria-hidden="true"></span>
+              <div class="project-card-content">
+                <div class="project-card-details">
+                  <header>
+                    <h2>Habit Tracker Application</h2>
+                  </header>
+                  <p>Desktop habit tracker to record and review daily habits, with JSON file-based storage and date-based daily tracking.</p>
+                  <div class="project-chips" aria-label="Technologies">
+                    <span class="project-chip">Python</span>
+                    <span class="project-chip">Tkinter</span>
+                    <span class="project-chip">JSON</span>
+                  </div>
+                </div>
+                <footer class="project-card-footer">
+                  <a class="project-details-link" href="project-detail.html?id=habit-tracker">
+                    <span>View Details</span>
+                    <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+                  </a>
+                  <!-- TODO: Replace with this project's repository URL. -->
+                  <a class="project-github-link" href="https://github.com/niranjanraj1211" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"></path>
+                    </svg>
+                    <span>GitHub</span>
+                  </a>
+                </footer>
+              </div>
+            </article>
+          </div>
+
+          <div class="project-card-reveal scroll-reveal" data-scroll-reveal>
+            <article class="project-card" data-card-tilt data-cursor-hover data-cursor-label="View">
+              <div class="project-card-accent" aria-hidden="true"></div>
+              <span class="project-card-glare" aria-hidden="true"></span>
+              <div class="project-card-content">
+                <div class="project-card-details">
+                  <header>
+                    <h2>Data Structures Implementations</h2>
+                  </header>
+                  <p>Arrays, linked lists, stacks, queues, trees and binary search trees with insertion, deletion, traversal, searching and sorting.</p>
+                  <div class="project-chips" aria-label="Technologies">
+                    <span class="project-chip">C</span>
+                    <span class="project-chip">Java</span>
+                  </div>
+                </div>
+                <footer class="project-card-footer">
+                  <a class="project-details-link" href="project-detail.html?id=data-structures">
+                    <span>View Details</span>
+                    <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+                  </a>
+                  <!-- TODO: Replace with this project's repository URL. -->
+                  <a class="project-github-link" href="https://github.com/niranjanraj1211" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"></path>
+                    </svg>
+                    <span>GitHub</span>
+                  </a>
+                </footer>
+              </div>
+            </article>
+          </div>
+
+          <div class="project-card-reveal scroll-reveal" data-scroll-reveal>
+            <article class="project-card" data-card-tilt data-cursor-hover data-cursor-label="View">
+              <div class="project-card-accent" aria-hidden="true"></div>
+              <span class="project-card-glare" aria-hidden="true"></span>
+              <div class="project-card-content">
+                <div class="project-card-details">
+                  <header>
+                    <h2>Operating Systems Practical Work</h2>
+                  </header>
+                  <p>POSIX threads, mutexes and semaphores, classic synchronization problems, CPU scheduling, memory allocation and page replacement.</p>
+                  <div class="project-chips" aria-label="Technologies">
+                    <span class="project-chip">C</span>
+                    <span class="project-chip">POSIX Threads</span>
+                  </div>
+                </div>
+                <footer class="project-card-footer">
+                  <a class="project-details-link" href="project-detail.html?id=operating-systems">
+                    <span>View Details</span>
+                    <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+                  </a>
+                  <!-- TODO: Replace with this project's repository URL. -->
+                  <a class="project-github-link" href="https://github.com/niranjanraj1211" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"></path>
+                    </svg>
+                    <span>GitHub</span>
+                  </a>
+                </footer>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+    <div data-site-footer></div>
+  </div>
+</body>
+</html>

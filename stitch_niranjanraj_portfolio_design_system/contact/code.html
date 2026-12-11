@@ -1,0 +1,264 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Niranjanraj S</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'background': '#0B1220',
+        'on-background': '#E6EDF7',
+        'surface': '#121C2E',
+        'on-surface': '#E6EDF7',
+        'on-surface-muted': '#8FA1BA',
+        'accent-teal': '#2DD4BF',
+        'on-accent-teal': '#00201C',
+        'accent-teal-tint': '#003731',
+        'border': '#1E2A40',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'gutter-2xl': '48px',
+        'section': '80px',
+        'page-margin': '80px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1.1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.25px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+  <style>
+    .bg-dot-grid {
+      background-image: radial-gradient(rgba(143, 161, 186, 0.12) 1px, transparent 1px);
+      background-size: 28px 28px;
+    }
+    .hover-teal-glow:hover {
+      box-shadow: 0 0 28px rgba(45, 212, 191, 0.16);
+      border-color: rgba(45, 212, 191, 0.45);
+    }
+    .btn-teal-glow:hover {
+      box-shadow: 0 0 28px rgba(45, 212, 191, 0.16);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body antialiased">
+  <div id="top" class="min-h-[1024px] flex flex-col bg-background bg-dot-grid" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Sticky Minimal Navbar -->
+    <header class="sticky top-0 z-30 w-full bg-background/95 border-b border-border">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+        <!-- Logo -->
+        <a href="#top" class="font-headline text-headline-md text-on-background tracking-tight hover:text-accent-teal transition-colors duration-state-change ease-state-change focus:outline-none focus:ring-2 focus:ring-accent-teal/60 rounded-sm px-1">
+          <span data-design-text-token="headline-md">NS</span>
+        </a>
+
+        <!-- Navigation Links -->
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#home" class="font-label text-title-md text-on-surface-muted hover:text-on-background transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="title-md">Home</span>
+          </a>
+          <a href="#about" class="font-label text-title-md text-on-surface-muted hover:text-on-background transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="title-md">About</span>
+          </a>
+          <a href="#projects" class="font-label text-title-md text-on-surface-muted hover:text-on-background transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="title-md">Projects</span>
+          </a>
+          <a href="#education" class="font-label text-title-md text-on-surface-muted hover:text-on-background transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="title-md">Education</span>
+          </a>
+          <a href="#contact" aria-current="page" class="font-label text-title-md text-accent-teal transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="title-md">Contact</span>
+          </a>
+        </nav>
+
+        <!-- Outlined Teal Resume Button -->
+        <div class="flex items-center">
+          <!-- COMPONENT: button-secondary-compact -->
+          <button data-component-id="button-secondary-compact" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-2.5 rounded border border-accent-teal text-accent-teal bg-transparent font-label text-title-md hover:bg-accent-teal-tint/40 btn-teal-glow transition-colors duration-state-change ease-state-change focus:outline-none focus:ring-2 focus:ring-accent-teal/60">
+            <span data-design-text-token="title-md">Resume</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 w-full max-w-7xl mx-auto px-gutter-lg lg:px-page-margin py-section flex flex-col gap-gutter-2xl">
+
+      <!-- Heading -->
+      <section id="contact" aria-labelledby="contact-heading" class="flex flex-col gap-gutter-sm">
+        <!-- COMPONENT: typography-display -->
+        <h1 id="contact-heading" data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-on-background text-balance">Let&#39;s work together</h1>
+        <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-muted">Open to internship opportunities.</p>
+      </section>
+
+      <!-- Two Columns: Contact Cards (Left) + Form Card (Right) -->
+      <section aria-label="Contact options and message form" class="grid grid-cols-1 lg:grid-cols-12 items-start gap-gutter-2xl">
+
+        <!-- Left Column: Email & GitHub Cards -->
+        <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+
+          <!-- Email Card -->
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-md bg-surface border border-border p-gutter-lg flex items-center justify-between gap-gutter-md hover-teal-glow transition-colors duration-state-change ease-state-change">
+            <div class="flex items-center gap-gutter-md min-w-0">
+              <div class="w-10 h-10 rounded bg-background border border-border flex items-center justify-center shrink-0 text-accent-teal">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">mail</span>
+              </div>
+              <div class="flex flex-col gap-0.5 min-w-0">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-muted">Email</span>
+                <a href="mailto:niranjanrajs1211@gmail.com" data-design-text-token="body-md" class="font-body text-body-md text-on-surface hover:text-accent-teal transition-colors duration-state-change ease-state-change break-all">niranjanrajs1211@gmail.com</a>
+              </div>
+            </div>
+
+            <button type="button" id="copy-email-btn" onclick="navigator.clipboard &amp;&amp; navigator.clipboard.writeText(&#39;niranjanrajs1211@gmail.com&#39;); this.querySelector(&#39;span&#39;).textContent=&#39;Copied&#39;; setTimeout(() =&gt; { this.querySelector(&#39;span&#39;).textContent=&#39;Copy&#39;; }, 1800);" class="shrink-0 inline-flex items-center gap-gutter-xs px-3 py-1.5 rounded border border-border bg-background text-on-surface-muted hover:text-accent-teal hover:border-accent-teal/50 font-label text-label-sm transition-colors duration-state-change ease-state-change focus:outline-none focus:ring-2 focus:ring-accent-teal/60">
+              <span data-design-text-token="label-sm">Copy</span>
+            </button>
+          </article>
+
+          <!-- GitHub Card -->
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-md bg-surface border border-border p-gutter-lg flex items-center justify-between gap-gutter-md hover-teal-glow transition-colors duration-state-change ease-state-change">
+            <div class="flex items-center gap-gutter-md min-w-0">
+              <div class="w-10 h-10 rounded bg-background border border-border flex items-center justify-center shrink-0 text-accent-teal">
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 0.297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"></path>
+                </svg>
+              </div>
+              <div class="flex flex-col gap-0.5 min-w-0">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-muted">GitHub</span>
+                <a href="https://github.com/niranjanraj1211" target="_blank" rel="noopener noreferrer" data-design-text-token="body-md" class="font-body text-body-md text-on-surface hover:text-accent-teal transition-colors duration-state-change ease-state-change break-all">github.com/niranjanraj1211</a>
+              </div>
+            </div>
+
+            <a href="https://github.com/niranjanraj1211" target="_blank" rel="noopener noreferrer" class="shrink-0 inline-flex items-center gap-gutter-xs px-3 py-1.5 rounded border border-border bg-background text-on-surface-muted hover:text-accent-teal hover:border-accent-teal/50 font-label text-label-sm transition-colors duration-state-change ease-state-change focus:outline-none focus:ring-2 focus:ring-accent-teal/60">
+              <span data-design-text-token="label-sm">Open</span>
+              <span class="material-symbols-outlined text-[14px]" aria-hidden="true">open_in_new</span>
+            </a>
+          </article>
+
+        </div>
+
+        <!-- Right Column: Message Form Card -->
+        <div class="lg:col-span-7">
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-md bg-surface border border-border p-gutter-lg lg:p-gutter-xl hover-teal-glow transition-colors duration-state-change ease-state-change">
+            <form action="#" method="post" class="flex flex-col gap-gutter-lg" onsubmit="event.preventDefault();">
+
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="contact-name" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">
+                  Name
+                </label>
+                <input id="contact-name" name="name" type="text" placeholder="Your name" required class="w-full rounded bg-background border border-border px-gutter-md py-3 font-body text-body-md text-on-background placeholder:text-on-surface-muted/60 focus:border-accent-teal focus:ring-1 focus:ring-accent-teal focus:outline-none transition-colors duration-state-change ease-state-change">
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="contact-email" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">
+                  Email
+                </label>
+                <input id="contact-email" name="email" type="email" placeholder="you@example.com" required class="w-full rounded bg-background border border-border px-gutter-md py-3 font-body text-body-md text-on-background placeholder:text-on-surface-muted/60 focus:border-accent-teal focus:ring-1 focus:ring-accent-teal focus:outline-none transition-colors duration-state-change ease-state-change">
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="contact-message" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">
+                  Message
+                </label>
+                <textarea id="contact-message" name="message" rows="4" placeholder="Write your message..." required class="w-full rounded bg-background border border-border px-gutter-md py-3 font-body text-body-md text-on-background placeholder:text-on-surface-muted/60 focus:border-accent-teal focus:ring-1 focus:ring-accent-teal focus:outline-none transition-colors duration-state-change ease-state-change resize-y"></textarea>
+              </div>
+
+              <div class="pt-gutter-xs">
+                <!-- COMPONENT: button-primary -->
+                <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-accent-teal text-on-accent-teal font-label text-label-lg btn-teal-glow transition-all duration-state-change ease-state-change focus:outline-none focus:ring-2 focus:ring-accent-teal/60">
+                  <span data-design-text-token="label-lg">Send Message</span>
+                </button>
+              </div>
+
+            </form>
+          </article>
+        </div>
+
+      </section>
+
+    </main>
+
+    <!-- Slim Single-Line Footer -->
+    <footer class="w-full border-t border-border bg-background">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin h-16 flex items-center justify-between gap-gutter-md">
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">
+          © 2026 Niranjanraj S
+        </p>
+
+        <div class="flex items-center gap-gutter-lg">
+          <div class="flex items-center gap-gutter-md">
+            <a href="https://github.com/niranjanraj1211" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="text-on-surface-muted hover:text-accent-teal transition-colors duration-state-change ease-state-change">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 0.297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"></path>
+              </svg>
+            </a>
+            <a href="mailto:niranjanrajs1211@gmail.com" aria-label="Email" class="text-on-surface-muted hover:text-accent-teal transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">mail</span>
+            </a>
+          </div>
+
+          <a href="#top" class="inline-flex items-center gap-gutter-xs font-body text-body-sm text-on-surface-muted hover:text-accent-teal transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="body-sm">Back to top</span>
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_upward</span>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+
+</body></html>

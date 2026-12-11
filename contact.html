@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0B1220">
+  <title>Contact | Niranjanraj S</title>
+  <meta name="description" content="Contact Niranjanraj S about internship opportunities, software projects, or collaboration.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contact | Niranjanraj S">
+  <meta property="og:description" content="Open to internship opportunities and software collaboration.">
+  <meta property="og:image" content="assets/og-image.svg">
+  <meta property="og:image:alt" content="Niranjanraj S — Computer Science student building practical software">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <script src="js/layout.js" defer></script>
+  <script src="js/cursor.js" defer></script>
+  <script src="js/contact.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body data-page="contact">
+  <div class="site-shell" id="top">
+    <div data-site-header></div>
+    <main id="main-content" class="page-main contact-main" tabindex="-1">
+      <section class="contact-heading" aria-labelledby="contact-title">
+        <h1 id="contact-title">Let's work together</h1>
+        <p>Open to internship opportunities.</p>
+      </section>
+
+      <section class="contact-grid" aria-label="Contact options and message form">
+        <div class="contact-options">
+          <article class="contact-card magnetic-element" data-magnetic data-card-glow>
+            <div class="contact-card-details">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M3 5.5h18v13H3z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"></path>
+                  <path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+              </span>
+              <div class="contact-card-copy">
+                <span class="contact-card-label">Email</span>
+                <a class="contact-card-value" href="mailto:niranjanrajs1211@gmail.com">niranjanrajs1211@gmail.com</a>
+              </div>
+            </div>
+            <div class="copy-action">
+              <button class="copy-email-button" type="button" data-copy-email>Copy</button>
+              <span class="copy-feedback" id="copy-email-feedback" aria-live="polite"></span>
+            </div>
+          </article>
+
+          <article class="contact-card magnetic-element" data-magnetic data-card-glow>
+            <div class="contact-card-details">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"></path>
+                </svg>
+              </span>
+              <div class="contact-card-copy">
+                <span class="contact-card-label">GitHub</span>
+                <a class="contact-card-value" href="https://github.com/niranjanraj1211" target="_blank" rel="noopener noreferrer">github.com/niranjanraj1211</a>
+              </div>
+            </div>
+            <a class="contact-open-link" href="https://github.com/niranjanraj1211" target="_blank" rel="noopener noreferrer">
+              <span>Open</span>
+              <span class="material-symbols-outlined" aria-hidden="true">open_in_new</span>
+            </a>
+          </article>
+        </div>
+
+        <article class="contact-form-card" data-card-glow>
+          <!-- TODO Formspree: Replace only this action with your Formspree endpoint. -->
+          <form id="contact-form" action="mailto:niranjanrajs1211@gmail.com" method="post" novalidate>
+            <div class="contact-field">
+              <label for="contact-name">Name</label>
+              <input id="contact-name" name="name" type="text" placeholder="Your name" autocomplete="name" required aria-describedby="contact-name-error">
+              <span class="field-error" id="contact-name-error"></span>
+            </div>
+
+            <div class="contact-field">
+              <label for="contact-email">Email</label>
+              <input id="contact-email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required aria-describedby="contact-email-error">
+              <span class="field-error" id="contact-email-error"></span>
+            </div>
+
+            <div class="contact-field">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" name="message" rows="4" placeholder="Write your message..." required aria-describedby="contact-message-error"></textarea>
+              <span class="field-error" id="contact-message-error"></span>
+            </div>
+
+            <div class="contact-form-actions">
+              <button class="contact-submit magnetic-element" type="submit" data-magnetic>Send Message</button>
+              <p class="contact-form-status" id="contact-form-status" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </article>
+      </section>
+    </main>
+    <div data-site-footer></div>
+  </div>
+</body>
+</html>

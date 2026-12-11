@@ -1,0 +1,229 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Niranjanraj S — Portfolio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'background': '#0B1220',
+        'on-background': '#E6EDF7',
+        'surface': '#121C2E',
+        'on-surface': '#E6EDF7',
+        'on-surface-muted': '#8FA1BA',
+        'accent-teal': '#2DD4BF',
+        'on-accent-teal': '#00201C',
+        'accent-teal-tint': '#003731',
+        'border': '#1E2A40',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'gutter-2xl': '48px',
+        'section': '80px',
+        'page-margin': '80px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1.1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.25px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+  <style>
+    .bg-dot-grid {
+      background-image: radial-gradient(rgba(143, 161, 186, 0.12) 1px, transparent 1px);
+      background-size: 28px 28px;
+    }
+    .panel-dot-grid {
+      background-image: radial-gradient(rgba(143, 161, 186, 0.18) 1px, transparent 1px);
+      background-size: 22px 22px;
+    }
+    .hover-teal-glow:hover {
+      box-shadow: 0 0 28px rgba(45, 212, 191, 0.16);
+    }
+    .panel-teal-glow {
+      box-shadow: 0 0 48px rgba(45, 212, 191, 0.08);
+    }
+    .panel-teal-glow:hover {
+      box-shadow: 0 0 56px rgba(45, 212, 191, 0.16);
+      border-color: rgba(45, 212, 191, 0.45);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body antialiased">
+  <div id="top" class="min-h-[1024px] flex flex-col bg-background bg-dot-grid" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Sticky Minimal Navbar -->
+    <header class="sticky top-0 z-30 w-full bg-background/95 border-b border-border">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+        <!-- Logo -->
+        <a href="#top" class="font-headline text-headline-md text-on-background tracking-tight hover:text-accent-teal transition-colors duration-state-change ease-state-change focus:outline-none focus:ring-2 focus:ring-accent-teal/60 rounded-sm px-1">
+          <span data-design-text-token="headline-md">NS</span>
+        </a>
+
+        <!-- Navigation Links -->
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#home" aria-current="page" class="font-label text-title-md text-accent-teal transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="title-md">Home</span>
+          </a>
+          <a href="#about" class="font-label text-title-md text-on-surface-muted hover:text-on-background transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="title-md">About</span>
+          </a>
+          <a href="#projects" class="font-label text-title-md text-on-surface-muted hover:text-on-background transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="title-md">Projects</span>
+          </a>
+          <a href="#education" class="font-label text-title-md text-on-surface-muted hover:text-on-background transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="title-md">Education</span>
+          </a>
+          <a href="#contact" class="font-label text-title-md text-on-surface-muted hover:text-on-background transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="title-md">Contact</span>
+          </a>
+        </nav>
+
+        <!-- Outlined Teal Resume Button -->
+        <div class="flex items-center">
+          <!-- COMPONENT: button-secondary-compact -->
+          <button data-component-id="button-secondary-compact" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-2.5 rounded border border-accent-teal text-accent-teal bg-transparent font-label text-title-md hover:bg-accent-teal-tint/40 hover-teal-glow transition-colors duration-state-change ease-state-change focus:outline-none focus:ring-2 focus:ring-accent-teal/60">
+            <span data-design-text-token="title-md">Resume</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Hero Section -->
+    <main id="home" class="flex-1 flex items-center">
+      <section class="w-full max-w-7xl mx-auto px-gutter-lg lg:px-page-margin py-section">
+        <div class="grid grid-cols-1 lg:grid-cols-12 items-center gap-gutter-2xl">
+
+          <!-- Left Column: Intro, CTAs, Socials -->
+          <div class="lg:col-span-6 flex flex-col items-start gap-gutter-lg">
+            <div class="flex flex-col items-start gap-gutter-sm">
+              <!-- COMPONENT: typography-label -->
+              <span data-component-id="typography-label" data-component-type="typography" data-component-variant="label" data-design-text-token="label-sm" class="font-label text-label-sm text-accent-teal">Hello, I&#39;m</span>
+
+              <!-- COMPONENT: typography-display -->
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-on-background text-balance">Niranjanraj S</h1>
+
+              <p data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface text-balance">Computer Science student building practical software.</p>
+            </div>
+
+            <!-- COMPONENT: typography-body -->
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-muted max-w-prose text-pretty">Second-year B.Tech CSE student with hands-on practice in C, Java and Python, interested in software development and problem-solving.</p>
+
+            <!-- Primary & Secondary Action Buttons -->
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <!-- COMPONENT: button-primary -->
+              <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-accent-teal text-on-accent-teal font-label text-label-lg hover-teal-glow transition-all duration-state-change ease-state-change focus:outline-none focus:ring-2 focus:ring-accent-teal/60">
+                <span data-design-text-token="label-lg">View Projects</span>
+              </button>
+
+              <!-- COMPONENT: button-secondary -->
+              <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded border border-accent-teal text-accent-teal bg-transparent font-label text-label-lg hover:bg-accent-teal-tint/40 hover-teal-glow transition-colors duration-state-change ease-state-change focus:outline-none focus:ring-2 focus:ring-accent-teal/60">
+                <span data-design-text-token="label-lg">Download Resume</span>
+              </button>
+            </div>
+
+            <!-- GitHub and Email Icon Links -->
+            <div class="flex items-center gap-gutter-md pt-gutter-xs">
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="inline-flex items-center justify-center w-9 h-9 rounded border border-border bg-surface text-on-surface-muted hover:text-accent-teal hover:border-accent-teal/50 hover-teal-glow transition-colors duration-state-change ease-state-change focus:outline-none focus:ring-2 focus:ring-accent-teal/60">
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 0.297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"></path>
+                </svg>
+              </a>
+              <a href="mailto:niranjanraj@example.com" aria-label="Email" class="inline-flex items-center justify-center w-9 h-9 rounded border border-border bg-surface text-on-surface-muted hover:text-accent-teal hover:border-accent-teal/50 hover-teal-glow transition-colors duration-state-change ease-state-change focus:outline-none focus:ring-2 focus:ring-accent-teal/60">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">mail</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: Profile Portrait Panel -->
+          <div class="lg:col-span-6 flex justify-center lg:justify-end">
+            <div class="relative w-full max-w-[480px] aspect-square rounded-md bg-surface border border-border panel-teal-glow transition-colors duration-state-change ease-state-change overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB3ANFw4Vhhpmfcj01rWy6s7iQpuPjL44QrxZbAL2CzazTKeBPE-XXq6i4T8tZmYcmFK_CiBnf8EuQeNtd3GCd7rkT2RIljSCIqTLLeby1yaUp_dOpgn5un5YvTBhkBJaWqbAUWbEST6Cv2WF9vhs-RvMsFtOGM7tEILh61T1_RDKSd0gjPS5ypafYXhvdQQkEHPsj3vYgSgjPosXIS3gvCf74qVVpPnp4dXwCk9r2X7oY7OexDZCq4uuDW" alt="Portrait of Niranjanraj S" class="w-full h-full object-cover object-top scale-150 origin-top">
+            </div>
+          </div>
+
+        </div>
+      </section>
+    </main>
+
+    <!-- Slim Single-Line Footer -->
+    <footer class="w-full border-t border-border bg-background">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin h-16 flex items-center justify-between gap-gutter-md">
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">
+          © 2026 Niranjanraj S
+        </p>
+
+        <div class="flex items-center gap-gutter-lg">
+          <div class="flex items-center gap-gutter-md">
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="text-on-surface-muted hover:text-accent-teal transition-colors duration-state-change ease-state-change">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 0.297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"></path>
+              </svg>
+            </a>
+            <a href="mailto:niranjanraj@example.com" aria-label="Email" class="text-on-surface-muted hover:text-accent-teal transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">mail</span>
+            </a>
+          </div>
+
+          <a href="#top" class="inline-flex items-center gap-gutter-xs font-body text-body-sm text-on-surface-muted hover:text-accent-teal transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="body-sm">Back to top</span>
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_upward</span>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+
+</body></html>

@@ -144,43 +144,34 @@
   width: min(100%, 480px);
   aspect-ratio: 1;
   overflow: hidden;
-  border: 1px solid var(--color-border);
+  border: 1px solid transparent;
   border-radius: var(--radius-card);
-  background: var(--color-card);
-  box-shadow: 0 0 48px rgba(45, 212, 191, 0.08);
+  padding: 7px;
+  background: linear-gradient(135deg, #2DD4BF, #2563EB 58%, #8B5CF6);
+  box-shadow: 0 0 48px rgba(45, 212, 191, 0.14), 0 0 28px rgba(37, 99, 235, 0.1);
   isolation: isolate;
 }
 
 .hero-panel:hover {
-  border-color: rgba(45, 212, 191, 0.45);
   box-shadow: 0 0 56px rgba(45, 212, 191, 0.16);
 }
 
 .hero-profile-image {
   position: absolute;
-  z-index: 0;
-  inset: 0;
-  width: 100%;
-  height: 100%;
+  z-index: 2;
+  inset: 8px;
+  width: auto;
+  height: auto;
+  border-radius: 8px;
   object-fit: cover;
-  object-position: center 35%;
-  transform: scale(1.16) translateY(2%);
-}
-
-.hero-panel::after {
-  position: absolute;
-  z-index: 1;
-  inset: 0;
-  background: linear-gradient(180deg, rgba(11, 18, 32, 0.04), transparent 48%, rgba(11, 18, 32, 0.28));
-  content: "";
-  pointer-events: none;
+  object-position: center;
 }
 
 .hero-panel-grid,
 .hero-panel-glow {
   position: absolute;
-  z-index: 2;
-  inset: -8%;
+  z-index: 1;
+  inset: 0;
   pointer-events: none;
   will-change: transform;
 }
@@ -193,7 +184,6 @@
 }
 
 .hero-panel-glow {
-  z-index: 3;
   background: radial-gradient(circle at 50% 48%, rgba(45, 212, 191, 0.17), rgba(45, 212, 191, 0.045) 34%, transparent 68%);
   transform: translate3d(var(--glow-x, 0), var(--glow-y, 0), 0);
   transition: transform 550ms cubic-bezier(0.2, 0, 0, 1);
